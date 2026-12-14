@@ -1,5 +1,5 @@
 {
-  "name": "Monitor CCTV Personal",
+  "name": "Monitor CCTV",
   "short_name": "Cámaras",
   "start_url": "./index.html",
   "display": "standalone",

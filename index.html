@@ -26,7 +26,7 @@
   <header>
     <h2>Mis Cámaras</h2>
     <div class="controls">
-      <input type="text" id="serverHost" placeholder="IP Servidor (ej. 100.85.10.20:8889)">
+      <input type="text" id="serverHost" placeholder="IP Servidor (ej. 100.x.y.z:8889)">
       <button onclick="guardarHost()">Conectar</button>
     </div>
   </header>
@@ -34,14 +34,12 @@
   <div class="grid" id="cameraGrid"></div>
 
   <script>
-    // Lista de tus cámaras configuradas en mediamtx.yml
     const CAMARAS = [
-      { id: 'camara_sala', nombre: 'Sala Principal' },
-      { id: 'camara_entrada', nombre: 'Entrada Exterior' }
+      { id: 'patio_interior', nombre: 'Patio Interior' },
+      { id: 'entrada', nombre: 'Entrada' }
     ];
 
     const hostInput = document.getElementById('serverHost');
-    // Carga la IP guardada o usa localhost por defecto
     hostInput.value = localStorage.getItem('cctv_host') || '127.0.0.1:8889';
 
     function guardarHost() {
